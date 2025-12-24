@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Observatory - View the night sky and ISS tracking">
+    <title>Observatory | SpaceEdu</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/observatory.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">SpaceEdu</a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link">Planets <span class="arrow">▼</span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="planets/mercury.html">Mercury</a></li>
+                        <li><a href="planets/venus.html">Venus</a></li>
+                        <li><a href="planets/earth.html">Earth</a></li>
+                        <li><a href="planets/mars.html">Mars</a></li>
+                        <li><a href="planets/jupiter.html">Jupiter</a></li>
+                        <li><a href="planets/saturn.html">Saturn</a></li>
+                        <li><a href="planets/uranus.html">Uranus</a></li>
+                        <li><a href="planets/neptune.html">Neptune</a></li>
+                        <li class="divider"></li>
+                        <li><a href="planets/pluto.html">Pluto</a></li>
+                    </ul>
+                </li>
+                <li><a href="missions.html" class="nav-link">Missions</a></li>
+                <li><a href="observatory.html" class="nav-link active">Observatory</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+                <li><a href="enroll.html" class="nav-link btn-enroll">Enroll</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="stars"></div>
+    <div class="stars2"></div>
+    <div class="stars3"></div>
+
+    <section class="page-hero">
+        <div class="container">
+            <h1>Observatory</h1>
+            <p>Explore the night sky and track the International Space Station</p>
+        </div>
+    </section>
+
+    <section class="sky-tonight">
+        <div class="container">
+            <h2 class="section-title">Sky Tonight</h2>
+            <div class="sky-grid">
+                <div class="sky-card">
+                    <h3>🌙 Moon Phase</h3>
+                    <div class="moon-phase-visual">
+                        <div class="moon-circle">
+                            <div class="moon-shadow" id="moonShadow"></div>
+                        </div>
+                    </div>
+                    <p class="phase-name" id="phaseName">Waxing Gibbous</p>
+                    <p class="phase-detail">74% Illuminated</p>
+                </div>
+
+                <div class="sky-card">
+                    <h3>🌅 Sun Times</h3>
+                    <div class="sun-times">
+                        <div class="time-item">
+                            <span class="time-label">Sunrise</span>
+                            <span class="time-value" id="sunrise">6:42 AM</span>
+                        </div>
+                        <div class="time-item">
+                            <span class="time-label">Sunset</span>
+                            <span class="time-value" id="sunset">5:18 PM</span>
+                        </div>
+                        <div class="time-item">
+                            <span class="time-label">Day Length</span>
+                            <span class="time-value" id="dayLength">10h 36m</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sky-card">
+                    <h3>⭐ Visible Planets</h3>
+                    <div class="planets-list">
+                        <div class="planet-item">
+                            <span class="planet-name">Venus</span>
+                            <span class="visibility good">Excellent</span>
+                        </div>
+                        <div class="planet-item">
+                            <span class="planet-name">Mars</span>
+                            <span class="visibility moderate">Good</span>
+                        </div>
+                        <div class="planet-item">
+                            <span class="planet-name">Jupiter</span>
+                            <span class="visibility good">Excellent</span>
+                        </div>
+                        <div class="planet-item">
+                            <span class="planet-name">Saturn</span>
+                            <span class="visibility moderate">Good</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="iss-tracker">
+        <div class="container">
+            <h2 class="section-title">ISS Tracker</h2>
+            <p class="section-intro">Track the International Space Station in real-time</p>
+            
+            <div class="iss-info">
+                <div class="iss-visual">
+                    <div class="iss-map">
+                        <div class="iss-icon" id="issIcon">🛰️</div>
+                    </div>
+                    <div class="iss-trail" id="issTrail"></div>
+                </div>
+                
+                <div class="iss-data">
+                    <div class="data-card">
+                        <h3>Current Position</h3>
+                        <div class="data-row">
+                            <span>Latitude:</span>
+                            <span id="issLat">45.23° N</span>
+                        </div>
+                        <div class="data-row">
+                            <span>Longitude:</span>
+                            <span id="issLon">12.45° E</span>
+                        </div>
+                        <div class="data-row">
+                            <span>Altitude:</span>
+                            <span id="issAlt">408 km</span>
+                        </div>
+                        <div class="data-row">
+                            <span>Velocity:</span>
+                            <span id="issVel">27,600 km/h</span>
+                        </div>
+                    </div>
+
+                    <div class="data-card">
+                        <h3>Next Pass</h3>
+                        <p class="pass-time">
+                            <strong id="nextPass">Dec 24, 7:23 PM</strong>
+                        </p>
+                        <p class="pass-detail">
+                            Duration: <span id="passDuration">6 minutes</span><br>
+                            Max Elevation: <span id="passElevation">45°</span><br>
+                            Visibility: <span id="passVisibility">Excellent</span>
+                        </p>
+                        <button class="btn btn-primary" id="notifyBtn">Notify Me</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="upcoming-passes">
+                <h3>Upcoming Passes</h3>
+                <div class="passes-list">
+                    <div class="pass-item">
+                        <div class="pass-date">Dec 24, 7:23 PM</div>
+                        <div class="pass-details">
+                            <span>6 min</span>
+                            <span>45° elevation</span>
+                            <span class="visibility good">Excellent</span>
+                        </div>
+                    </div>
+                    <div class="pass-item">
+                        <div class="pass-date">Dec 24, 9:01 PM</div>
+                        <div class="pass-details">
+                            <span>4 min</span>
+                            <span>32° elevation</span>
+                            <span class="visibility moderate">Good</span>
+                        </div>
+                    </div>
+                    <div class="pass-item">
+                        <div class="pass-date">Dec 25, 6:14 AM</div>
+                        <div class="pass-details">
+                            <span>7 min</span>
+                            <span>58° elevation</span>
+                            <span class="visibility good">Excellent</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="astronomy-events">
+        <div class="container">
+            <h2 class="section-title">Upcoming Astronomy Events</h2>
+            <div class="events-grid">
+                <div class="event-card">
+                    <div class="event-date">
+                        <span class="month">Jan</span>
+                        <span class="day">3</span>
+                    </div>
+                    <div class="event-info">
+                        <h3>Quadrantids Meteor Shower Peak</h3>
+                        <p>Up to 40 meteors per hour. Best viewing after midnight.</p>
+                    </div>
+                </div>
+                <div class="event-card">
+                    <div class="event-date">
+                        <span class="month">Jan</span>
+                        <span class="day">25</span>
+                    </div>
+                    <div class="event-info">
+                        <h3>Full Wolf Moon</h3>
+                        <p>The first full moon of the year, named after howling wolves.</p>
+                    </div>
+                </div>
+                <div class="event-card">
+                    <div class="event-date">
+                        <span class="month">Feb</span>
+                        <span class="day">17</span>
+                    </div>
+                    <div class="event-info">
+                        <h3>Venus at Greatest Elongation</h3>
+                        <p>Venus will be at its highest point above the horizon.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>SpaceEdu</h4>
+                    <p>Explore the cosmos through interactive learning and data-driven visuals.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="missions.html">Missions</a></li>
+                        <li><a href="observatory.html">Observatory</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Learn More</h4>
+                    <ul>
+                        <li><a href="enroll.html">Enroll</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 SpaceEdu. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/observatory.js"></script>
+</body>
+</html>

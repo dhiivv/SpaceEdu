@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Space Missions - Explore past and upcoming space exploration missions">
+    <title>Missions | SpaceEdu</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/missions.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">SpaceEdu</a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link">Planets <span class="arrow">▼</span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="planets/mercury.html">Mercury</a></li>
+                        <li><a href="planets/venus.html">Venus</a></li>
+                        <li><a href="planets/earth.html">Earth</a></li>
+                        <li><a href="planets/mars.html">Mars</a></li>
+                        <li><a href="planets/jupiter.html">Jupiter</a></li>
+                        <li><a href="planets/saturn.html">Saturn</a></li>
+                        <li><a href="planets/uranus.html">Uranus</a></li>
+                        <li><a href="planets/neptune.html">Neptune</a></li>
+                        <li class="divider"></li>
+                        <li><a href="planets/pluto.html">Pluto</a></li>
+                    </ul>
+                </li>
+                <li><a href="missions.html" class="nav-link active">Missions</a></li>
+                <li><a href="observatory.html" class="nav-link">Observatory</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+                <li><a href="enroll.html" class="nav-link btn-enroll">Enroll</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="stars"></div>
+    <div class="stars2"></div>
+    <div class="stars3"></div>
+
+    <section class="page-hero">
+        <div class="container">
+            <h1>Space Missions</h1>
+            <p>Explore humanity's journey beyond Earth through past and upcoming missions</p>
+        </div>
+    </section>
+
+    <section class="missions-timeline">
+        <div class="container">
+            <div class="timeline-filter">
+                <button class="filter-btn active" data-filter="all">All Missions</button>
+                <button class="filter-btn" data-filter="past">Past</button>
+                <button class="filter-btn" data-filter="active">Active</button>
+                <button class="filter-btn" data-filter="upcoming">Upcoming</button>
+            </div>
+
+            <div class="missions-grid">
+                <div class="mission-card" data-status="past" data-year="1969">
+                    <div class="mission-badge past">Past</div>
+                    <h3>Apollo 11</h3>
+                    <p class="mission-date">July 20, 1969</p>
+                    <p class="mission-desc">First crewed Moon landing. Neil Armstrong and Buzz Aldrin became the first humans to walk on the lunar surface.</p>
+                    <div class="mission-stats">
+                        <span>🚀 NASA</span>
+                        <span>🌙 Moon</span>
+                    </div>
+                </div>
+
+                <div class="mission-card" data-status="past" data-year="1977">
+                    <div class="mission-badge past">Past</div>
+                    <h3>Voyager 1 & 2</h3>
+                    <p class="mission-date">September 1977</p>
+                    <p class="mission-desc">Grand tour of the outer solar system. Now in interstellar space, continuing to send data.</p>
+                    <div class="mission-stats">
+                        <span>🚀 NASA</span>
+                        <span>🌌 Interstellar</span>
+                    </div>
+                </div>
+
+                <div class="mission-card" data-status="active" data-year="2004">
+                    <div class="mission-badge active">Active</div>
+                    <h3>Rosetta</h3>
+                    <p class="mission-date">March 2004 - 2016</p>
+                    <p class="mission-desc">First spacecraft to orbit a comet and deploy a lander on its surface.</p>
+                    <div class="mission-stats">
+                        <span>🚀 ESA</span>
+                        <span>☄️ Comet</span>
+                    </div>
+                </div>
+
+                <div class="mission-card" data-status="active" data-year="2020">
+                    <div class="mission-badge active">Active</div>
+                    <h3>Perseverance Rover</h3>
+                    <p class="mission-date">July 2020</p>
+                    <p class="mission-desc">Mars rover searching for signs of ancient microbial life and collecting samples for future return to Earth.</p>
+                    <div class="mission-stats">
+                        <span>🚀 NASA</span>
+                        <span>🔴 Mars</span>
+                    </div>
+                </div>
+
+                <div class="mission-card" data-status="active" data-year="2021">
+                    <div class="mission-badge active">Active</div>
+                    <h3>James Webb Space Telescope</h3>
+                    <p class="mission-date">December 2021</p>
+                    <p class="mission-desc">Most powerful space telescope ever built, observing the universe in infrared wavelengths.</p>
+                    <div class="mission-stats">
+                        <span>🚀 NASA/ESA/CSA</span>
+                        <span>🔭 L2 Orbit</span>
+                    </div>
+                </div>
+
+                <div class="mission-card" data-status="upcoming" data-year="2024">
+                    <div class="mission-badge upcoming">Upcoming</div>
+                    <h3>Europa Clipper</h3>
+                    <p class="mission-date">October 2024</p>
+                    <p class="mission-desc">Mission to study Jupiter's moon Europa and its subsurface ocean to assess habitability.</p>
+                    <div class="mission-stats">
+                        <span>🚀 NASA</span>
+                        <span>🪐 Jupiter</span>
+                    </div>
+                </div>
+
+                <div class="mission-card" data-status="upcoming" data-year="2025">
+                    <div class="mission-badge upcoming">Upcoming</div>
+                    <h3>Artemis II</h3>
+                    <p class="mission-date">2025</p>
+                    <p class="mission-desc">First crewed mission of NASA's Artemis program, flying around the Moon.</p>
+                    <div class="mission-stats">
+                        <span>🚀 NASA</span>
+                        <span>🌙 Moon</span>
+                    </div>
+                </div>
+
+                <div class="mission-card" data-status="upcoming" data-year="2026">
+                    <div class="mission-badge upcoming">Upcoming</div>
+                    <h3>Artemis III</h3>
+                    <p class="mission-date">2026</p>
+                    <p class="mission-desc">Return humans to the lunar surface, including the first woman and person of color.</p>
+                    <div class="mission-stats">
+                        <span>🚀 NASA</span>
+                        <span>🌙 Moon</span>
+                    </div>
+                </div>
+
+                <div class="mission-card" data-status="upcoming" data-year="2028">
+                    <div class="mission-badge upcoming">Upcoming</div>
+                    <h3>Mars Sample Return</h3>
+                    <p class="mission-date">2028</p>
+                    <p class="mission-desc">Retrieve samples collected by Perseverance rover and return them to Earth for analysis.</p>
+                    <div class="mission-stats">
+                        <span>🚀 NASA/ESA</span>
+                        <span>🔴 Mars</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>SpaceEdu</h4>
+                    <p>Explore the cosmos through interactive learning and data-driven visuals.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="missions.html">Missions</a></li>
+                        <li><a href="observatory.html">Observatory</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Learn More</h4>
+                    <ul>
+                        <li><a href="enroll.html">Enroll</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 SpaceEdu. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/missions.js"></script>
+</body>
+</html>

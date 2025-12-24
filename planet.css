@@ -1,0 +1,773 @@
+/* Planet-specific styles */
+
+/* Planet Hero */
+.planet-hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-top: 100px;
+    padding-bottom: 4rem;
+}
+
+.planet-hero .hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.hero-text {
+    animation: fadeInLeft 1s ease-out;
+}
+
+.planet-title {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    background: linear-gradient(135deg, var(--primary-light), var(--secondary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    line-height: 1.2;
+}
+
+.planet-subtitle {
+    font-size: 1.3rem;
+    color: var(--primary-light);
+    margin-bottom: 1.5rem;
+    font-style: italic;
+}
+
+.planet-description {
+    color: var(--text-secondary);
+    margin-bottom: 1rem;
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+
+.hero-visual {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: fadeInRight 1s ease-out;
+}
+
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInRight {
+    from {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Planet Sphere */
+.planet-sphere {
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    position: relative;
+    animation: float 6s ease-in-out infinite;
+}
+
+/* Mercury - Grey, cratered, rocky surface */
+.mercury-sphere {
+    background: 
+        radial-gradient(circle at 65% 35%, rgba(140, 140, 150, 0.3) 3%, transparent 4%),
+        radial-gradient(circle at 25% 55%, rgba(100, 100, 110, 0.4) 2%, transparent 3%),
+        radial-gradient(circle at 45% 75%, rgba(120, 120, 130, 0.3) 4%, transparent 5%),
+        radial-gradient(circle at 80% 60%, rgba(110, 110, 120, 0.3) 2.5%, transparent 3.5%),
+        radial-gradient(circle at 35% 20%, rgba(130, 130, 140, 0.4) 3.5%, transparent 4.5%),
+        radial-gradient(circle at 30% 30%, #a8a8b0, #7a7a85, #5a5a65) !important;
+    box-shadow: 
+        inset -60px -60px 120px rgba(0, 0, 0, 0.7),
+        0 0 80px rgba(168, 168, 176, 0.4) !important;
+}
+
+/* Venus - Yellowish-white with thick cloud cover */
+.venus-sphere {
+    background: 
+        radial-gradient(ellipse at 40% 30%, rgba(255, 240, 200, 0.4), transparent 50%),
+        radial-gradient(ellipse at 70% 60%, rgba(230, 210, 160, 0.3), transparent 45%),
+        radial-gradient(ellipse at 20% 70%, rgba(255, 230, 180, 0.35), transparent 48%),
+        radial-gradient(circle at 30% 25%, #f5deb3, #daa520, #cd853f) !important;
+    box-shadow: 
+        inset -50px -50px 100px rgba(0, 0, 0, 0.4),
+        0 0 100px rgba(245, 222, 179, 0.6) !important;
+}
+
+/* Earth - Blue oceans, green continents, white clouds */
+.earth-sphere {
+    background: 
+        radial-gradient(ellipse at 55% 40%, rgba(255, 255, 255, 0.6) 8%, transparent 12%),
+        radial-gradient(ellipse at 30% 65%, rgba(34, 139, 34, 0.7) 12%, transparent 18%),
+        radial-gradient(ellipse at 70% 25%, rgba(255, 255, 255, 0.5) 6%, transparent 10%),
+        radial-gradient(circle at 30% 30%, #4a90e2, #2e7d32, #1a5490) !important;
+    box-shadow: 
+        inset -50px -50px 100px rgba(0, 0, 0, 0.5),
+        0 0 100px rgba(74, 144, 226, 0.6) !important;
+}
+
+/* Mars - Rust red with darker regions */
+.mars-sphere {
+    background: 
+        radial-gradient(ellipse at 45% 35%, rgba(139, 69, 19, 0.5) 15%, transparent 25%),
+        radial-gradient(ellipse at 65% 55%, rgba(101, 67, 33, 0.4) 12%, transparent 20%),
+        radial-gradient(ellipse at 25% 70%, rgba(160, 82, 45, 0.3) 10%, transparent 18%),
+        radial-gradient(circle at 30% 30%, #cd5c5c, #a0522d, #8b4513) !important;
+    box-shadow: 
+        inset -55px -55px 110px rgba(0, 0, 0, 0.6),
+        0 0 90px rgba(205, 92, 92, 0.5) !important;
+}
+
+/* Jupiter - Banded orange/brown with Great Red Spot */
+.jupiter-sphere {
+    background: 
+        linear-gradient(0deg, transparent 20%, rgba(139, 90, 43, 0.4) 22%, transparent 25%),
+        linear-gradient(0deg, transparent 35%, rgba(184, 134, 11, 0.3) 37%, transparent 40%),
+        linear-gradient(0deg, transparent 50%, rgba(160, 82, 45, 0.35) 52%, transparent 55%),
+        linear-gradient(0deg, transparent 70%, rgba(139, 90, 43, 0.3) 72%, transparent 75%),
+        radial-gradient(ellipse at 65% 45%, rgba(178, 34, 34, 0.6) 8%, transparent 12%),
+        radial-gradient(circle at 30% 35%, #daa520, #d2691e, #a0522d) !important;
+    box-shadow: 
+        inset -50px -50px 100px rgba(0, 0, 0, 0.5),
+        0 0 120px rgba(218, 165, 32, 0.6) !important;
+}
+
+/* Saturn - Pale gold with subtle bands */
+.saturn-sphere {
+    background: 
+        linear-gradient(0deg, transparent 25%, rgba(210, 180, 140, 0.3) 27%, transparent 30%),
+        linear-gradient(0deg, transparent 45%, rgba(222, 184, 135, 0.25) 47%, transparent 50%),
+        linear-gradient(0deg, transparent 65%, rgba(210, 180, 140, 0.3) 67%, transparent 70%),
+        radial-gradient(circle at 30% 30%, #f4e4c1, #daa520, #b8860b) !important;
+    box-shadow: 
+        inset -45px -45px 90px rgba(0, 0, 0, 0.4),
+        0 0 110px rgba(244, 228, 193, 0.5) !important;
+}
+
+/* Uranus - Cyan/turquoise ice giant */
+.uranus-sphere {
+    background: 
+        radial-gradient(ellipse at 40% 35%, rgba(175, 238, 238, 0.4), transparent 45%),
+        radial-gradient(ellipse at 60% 65%, rgba(127, 255, 212, 0.3), transparent 40%),
+        radial-gradient(circle at 30% 30%, #40e0d0, #20b2aa, #008b8b) !important;
+    box-shadow: 
+        inset -50px -50px 100px rgba(0, 0, 0, 0.5),
+        0 0 100px rgba(64, 224, 208, 0.6) !important;
+}
+
+/* Neptune - Deep blue with dynamic storm features */
+.neptune-sphere {
+    background: 
+        radial-gradient(ellipse at 55% 50%, rgba(65, 105, 225, 0.5) 12%, transparent 20%),
+        radial-gradient(ellipse at 30% 70%, rgba(30, 60, 150, 0.4) 10%, transparent 18%),
+        radial-gradient(circle at 30% 30%, #4169e1, #1e3a8a, #0f1e4d) !important;
+    box-shadow: 
+        inset -55px -55px 110px rgba(0, 0, 0, 0.6),
+        0 0 100px rgba(65, 105, 225, 0.6) !important;
+}
+
+/* Pluto - Tan/brown with heart-shaped Tombaugh Regio */
+.pluto-sphere {
+    background: 
+        radial-gradient(ellipse at 50% 55%, rgba(255, 218, 185, 0.7) 18%, transparent 25%),
+        radial-gradient(ellipse at 35% 35%, rgba(139, 90, 43, 0.5) 12%, transparent 18%),
+        radial-gradient(circle at 30% 30%, #d2b48c, #8b7355, #654321) !important;
+    box-shadow: 
+        inset -60px -60px 120px rgba(0, 0, 0, 0.7),
+        0 0 70px rgba(210, 180, 140, 0.4) !important;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0) rotate(0deg);
+    }
+    50% {
+        transform: translateY(-20px) rotate(5deg);
+    }
+}
+
+/* At a Glance Section */
+.at-a-glance {
+    padding: 6rem 0;
+    background: rgba(15, 15, 25, 0.5);
+}
+
+.glance-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.glance-card {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    padding: 2rem;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+.glance-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--primary);
+    box-shadow: 0 15px 40px rgba(99, 102, 241, 0.3);
+}
+
+.card-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+.glance-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    color: var(--primary-light);
+}
+
+.stat-value {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+}
+
+.stat-detail {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
+
+/* Seasons Section */
+.seasons-section {
+    padding: 6rem 0;
+}
+
+.section-intro {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 3rem;
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.seasons-interactive {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.season-visual {
+    position: relative;
+    width: 500px;
+    height: 500px;
+    margin: 0 auto;
+}
+
+.sun-center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80px;
+    height: 80px;
+    background: radial-gradient(circle, #ffd700, #ff8c00);
+    border-radius: 50%;
+    box-shadow: 0 0 80px rgba(255, 215, 0, 0.8);
+}
+
+.earth-orbit {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 350px;
+    height: 350px;
+    border: 2px dashed var(--card-border);
+    border-radius: 50%;
+}
+
+.earth-position {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    transition: transform 0.3s ease;
+}
+
+.earth-mini {
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, #4a90e2, #2e7d32);
+    border-radius: 50%;
+    box-shadow: 0 0 20px rgba(74, 144, 226, 0.6);
+}
+
+.axis-line {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(23.5deg);
+    width: 2px;
+    height: 60px;
+    background: var(--primary-light);
+}
+
+.season-labels {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.season-label {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    white-space: nowrap;
+}
+
+.season-controls {
+    padding: 2rem;
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+}
+
+.season-controls label {
+    display: block;
+    margin-bottom: 1rem;
+    color: var(--primary-light);
+    font-weight: 600;
+}
+
+#seasonSlider {
+    width: 100%;
+    height: 8px;
+    border-radius: 5px;
+    background: var(--card-border);
+    outline: none;
+    margin-bottom: 2rem;
+}
+
+#seasonSlider::-webkit-slider-thumb {
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: var(--primary);
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(99, 102, 241, 0.5);
+}
+
+#seasonSlider::-moz-range-thumb {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: var(--primary);
+    cursor: pointer;
+    border: none;
+    box-shadow: 0 0 10px rgba(99, 102, 241, 0.5);
+}
+
+.season-info h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: var(--primary-light);
+}
+
+.season-info p {
+    color: var(--text-secondary);
+    line-height: 1.8;
+}
+
+/* Moon Dynamics Section */
+.moon-dynamics {
+    padding: 6rem 0;
+    background: rgba(15, 15, 25, 0.5);
+}
+
+.dynamics-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.dynamics-text h3 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    color: var(--primary-light);
+}
+
+.dynamics-text > p {
+    color: var(--text-secondary);
+    line-height: 1.8;
+    margin-bottom: 2rem;
+}
+
+.tide-info {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.info-item {
+    padding: 1.5rem;
+    background: var(--card-bg);
+    border-left: 3px solid var(--primary);
+    border-radius: 8px;
+}
+
+.info-item strong {
+    display: block;
+    color: var(--primary-light);
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.info-item p {
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+.tide-animation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.tide-visual {
+    position: relative;
+    width: 400px;
+    height: 400px;
+}
+
+.moon-orbit-vis {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.earth-center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100px;
+    height: 100px;
+    background: linear-gradient(135deg, #4a90e2, #2e7d32);
+    border-radius: 50%;
+    box-shadow: 0 0 50px rgba(74, 144, 226, 0.5);
+}
+
+.moon-vis {
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 40px;
+    height: 40px;
+    background: #ccc;
+    border-radius: 50%;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+    animation: orbitMoon 10s linear infinite;
+}
+
+@keyframes orbitMoon {
+    from {
+        transform: translateX(-50%) rotate(0deg) translateX(150px) rotate(0deg);
+    }
+    to {
+        transform: translateX(-50%) rotate(360deg) translateX(150px) rotate(-360deg);
+    }
+}
+
+.tide-indicator {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    height: 100px;
+}
+
+.tide-wave {
+    position: absolute;
+    width: 100%;
+    height: 50%;
+    background: rgba(74, 144, 226, 0.3);
+    border-radius: 50% 50% 0 0;
+    animation: tide 6s ease-in-out infinite;
+}
+
+.high-tide {
+    bottom: 0;
+}
+
+.low-tide {
+    bottom: 0;
+    animation-delay: 3s;
+    opacity: 0.5;
+}
+
+@keyframes tide {
+    0%, 100% {
+        transform: translateY(0) scaleY(1);
+    }
+    50% {
+        transform: translateY(-20px) scaleY(1.2);
+    }
+}
+
+/* Human Footprint Section */
+.human-footprint {
+    padding: 6rem 0;
+}
+
+.footprint-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+}
+
+.footprint-card {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: all 0.3s;
+}
+
+.footprint-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary);
+    box-shadow: 0 15px 40px rgba(99, 102, 241, 0.3);
+}
+
+.card-header {
+    padding: 2rem 2rem 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.card-header .card-icon {
+    font-size: 2.5rem;
+}
+
+.card-header h3 {
+    font-size: 1.5rem;
+    color: var(--primary-light);
+}
+
+.card-body {
+    padding: 0 2rem 2rem;
+}
+
+.card-body ul {
+    list-style: none;
+    margin-bottom: 1rem;
+}
+
+.card-body li {
+    padding: 0.5rem 0;
+    color: var(--text-secondary);
+    border-bottom: 1px solid var(--card-border);
+}
+
+.card-body li:last-child {
+    border-bottom: none;
+}
+
+.card-body strong {
+    color: var(--primary-light);
+}
+
+.card-body p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin: 1rem 0;
+}
+
+.read-more {
+    color: var(--primary-light);
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.read-more:hover {
+    color: var(--secondary);
+}
+
+/* Timeline Section */
+.timeline-section {
+    padding: 6rem 0;
+    background: rgba(15, 15, 25, 0.5);
+}
+
+.timeline {
+    position: relative;
+    max-width: 900px;
+    margin: 0 auto;
+    padding-left: 50px;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 20px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: var(--card-border);
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 3rem;
+    padding-left: 50px;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: 13px;
+    top: 0;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: var(--primary);
+    border: 3px solid var(--bg-dark);
+    box-shadow: 0 0 20px rgba(99, 102, 241, 0.5);
+}
+
+.timeline-date {
+    position: absolute;
+    left: -70px;
+    top: 0;
+    color: var(--primary-light);
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.timeline-content {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    padding: 1.5rem;
+    transition: all 0.3s;
+}
+
+.timeline-content:hover {
+    border-color: var(--primary);
+    box-shadow: 0 10px 30px rgba(99, 102, 241, 0.2);
+    transform: translateX(10px);
+}
+
+.timeline-content h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.75rem;
+    color: var(--primary-light);
+}
+
+.timeline-content p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+/* Planet CTA */
+.planet-cta {
+    padding: 6rem 0;
+    text-align: center;
+}
+
+.planet-cta h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.planet-cta p {
+    font-size: 1.2rem;
+    color: var(--text-secondary);
+    margin-bottom: 2rem;
+}
+
+.cta-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .planet-hero .hero-content,
+    .seasons-interactive,
+    .dynamics-content {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .planet-sphere {
+        width: 300px;
+        height: 300px;
+    }
+
+    .season-visual {
+        width: 400px;
+        height: 400px;
+    }
+}
+
+@media (max-width: 768px) {
+    .planet-title {
+        font-size: 2rem;
+    }
+
+    .planet-subtitle {
+        font-size: 1.1rem;
+    }
+
+    .glance-grid,
+    .footprint-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .timeline {
+        padding-left: 30px;
+    }
+
+    .timeline-date {
+        position: static;
+        display: block;
+        margin-bottom: 0.5rem;
+    }
+
+    .season-visual {
+        width: 320px;
+        height: 320px;
+    }
+
+    .earth-orbit {
+        width: 280px;
+        height: 280px;
+    }
+}

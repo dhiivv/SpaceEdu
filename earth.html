@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Earth - The Blue Planet. Explore Earth's unique characteristics, seasons, and moon interactions.">
+    <title>Earth — The Blue Planet | SpaceEdu</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/planet.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="../index.html" class="logo">SpaceEdu</a>
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link active">Planets <span class="arrow">▼</span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="mercury.html">Mercury</a></li>
+                        <li><a href="venus.html">Venus</a></li>
+                        <li><a href="earth.html">Earth</a></li>
+                        <li><a href="mars.html">Mars</a></li>
+                        <li><a href="jupiter.html">Jupiter</a></li>
+                        <li><a href="saturn.html">Saturn</a></li>
+                        <li><a href="uranus.html">Uranus</a></li>
+                        <li><a href="neptune.html">Neptune</a></li>
+                        <li class="divider"></li>
+                        <li><a href="pluto.html">Pluto</a></li>
+                    </ul>
+                </li>
+                <li><a href="../missions.html" class="nav-link">Missions</a></li>
+                <li><a href="../observatory.html" class="nav-link">Observatory</a></li>
+                <li><a href="../blog.html" class="nav-link">Blog</a></li>
+                <li><a href="../enroll.html" class="nav-link btn-enroll">Enroll</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Starry Background -->
+    <div class="stars"></div>
+    <div class="stars2"></div>
+    <div class="stars3"></div>
+
+    <!-- Hero Section -->
+    <section class="planet-hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="planet-title">THE BLUE PLANET — EARTH</h1>
+                    <p class="planet-subtitle">Third from the Sun. Tilted axis. Oceans that breathe with the Moon.</p>
+                    <p class="planet-description">
+                        Earth is the third planet from the Sun. Its axis is tilted relative to its orbital plane, 
+                        producing seasons. The gravitational interplay between Earth and its Moon drives tides, 
+                        stabilizes our orientation, and subtly slows rotation over geologic time.
+                    </p>
+                    <p class="planet-description">
+                        Oceans, clouds, and life give Earth its distinct blue signature—our home and a laboratory 
+                        for understanding climate, geology, and habitability.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#details" class="btn btn-primary">Learn More</a>
+                        <a href="#interactive" class="btn btn-secondary">Play Trailer</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="planet-sphere earth-sphere"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- At a Glance Section -->
+    <section id="details" class="at-a-glance">
+        <div class="container">
+            <h2 class="section-title">At a Glance</h2>
+            <div class="glance-grid">
+                <div class="glance-card" data-stat="distance">
+                    <div class="card-icon">🌍</div>
+                    <h3>Distance from Sun</h3>
+                    <p class="stat-value">149.6 million km</p>
+                    <p class="stat-detail">1 Astronomical Unit (AU)</p>
+                </div>
+                <div class="glance-card" data-stat="orbit">
+                    <div class="card-icon">🔄</div>
+                    <h3>Orbital Period</h3>
+                    <p class="stat-value">365.25 days</p>
+                    <p class="stat-detail">1 Earth year</p>
+                </div>
+                <div class="glance-card" data-stat="tilt">
+                    <div class="card-icon">📐</div>
+                    <h3>Axial Tilt</h3>
+                    <p class="stat-value">23.5°</p>
+                    <p class="stat-detail">Causes our seasons</p>
+                </div>
+                <div class="glance-card" data-stat="gravity">
+                    <div class="card-icon">⬇️</div>
+                    <h3>Surface Gravity</h3>
+                    <p class="stat-value">9.8 m/s²</p>
+                    <p class="stat-detail">Standard gravitational acceleration</p>
+                </div>
+                <div class="glance-card" data-stat="moon">
+                    <div class="card-icon">🌙</div>
+                    <h3>Moon Interaction</h3>
+                    <p class="stat-value">Tidal Forces</p>
+                    <p class="stat-detail">Creates ocean tides, stabilizes axis</p>
+                </div>
+                <div class="glance-card" data-stat="diameter">
+                    <div class="card-icon">📏</div>
+                    <h3>Diameter</h3>
+                    <p class="stat-value">12,742 km</p>
+                    <p class="stat-detail">Equatorial measurement</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive: Seasons & Tilt -->
+    <section id="interactive" class="seasons-section">
+        <div class="container">
+            <h2 class="section-title">Seasons & Axial Tilt</h2>
+            <p class="section-intro">
+                Earth's 23.5° tilt causes our seasons. As Earth orbits the Sun, different hemispheres 
+                receive varying amounts of sunlight throughout the year.
+            </p>
+            <div class="seasons-interactive">
+                <div class="season-visual">
+                    <div class="sun-center"></div>
+                    <div class="earth-orbit">
+                        <div class="earth-position" id="earthPosition">
+                            <div class="earth-mini"></div>
+                            <div class="axis-line"></div>
+                        </div>
+                    </div>
+                    <div class="season-labels">
+                        <div class="season-label" style="top: 10%; left: 50%;">Summer (NH)</div>
+                        <div class="season-label" style="top: 50%; right: 10%;">Fall (NH)</div>
+                        <div class="season-label" style="bottom: 10%; left: 50%;">Winter (NH)</div>
+                        <div class="season-label" style="top: 50%; left: 10%;">Spring (NH)</div>
+                    </div>
+                </div>
+                <div class="season-controls">
+                    <label for="seasonSlider">Adjust Earth's Position</label>
+                    <input type="range" id="seasonSlider" min="0" max="360" value="0" step="1">
+                    <div class="season-info">
+                        <h3 id="seasonName">Northern Summer Solstice</h3>
+                        <p id="seasonDesc">
+                            The Northern Hemisphere is tilted toward the Sun, receiving the most direct sunlight. 
+                            This creates the longest day of the year in the north and the shortest in the south.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Earth-Moon Dynamics -->
+    <section class="moon-dynamics">
+        <div class="container">
+            <h2 class="section-title">Earth–Moon Dynamics</h2>
+            <div class="dynamics-content">
+                <div class="dynamics-text">
+                    <h3>Tidal Forces</h3>
+                    <p>
+                        The Moon's gravitational pull creates bulges in Earth's oceans, producing high and low 
+                        tides. As Earth rotates beneath these bulges, coastal regions experience approximately 
+                        two high tides and two low tides every 24 hours and 50 minutes.
+                    </p>
+                    <div class="tide-info">
+                        <div class="info-item">
+                            <strong>Lunar Synodic Month:</strong>
+                            <p>29.5 days - time between two identical Moon phases</p>
+                        </div>
+                        <div class="info-item">
+                            <strong>Spring Tides:</strong>
+                            <p>Occur during full and new moons when Sun and Moon align</p>
+                        </div>
+                        <div class="info-item">
+                            <strong>Neap Tides:</strong>
+                            <p>Occur during quarter moons when gravitational forces partially cancel</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="tide-animation">
+                    <div class="tide-visual">
+                        <div class="moon-orbit-vis">
+                            <div class="earth-center"></div>
+                            <div class="moon-vis"></div>
+                        </div>
+                        <div class="tide-indicator">
+                            <div class="tide-wave high-tide"></div>
+                            <div class="tide-wave low-tide"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Human Footprint -->
+    <section class="human-footprint">
+        <div class="container">
+            <h2 class="section-title">Human Footprint</h2>
+            <div class="footprint-grid">
+                <div class="footprint-card">
+                    <div class="card-header">
+                        <span class="card-icon">🌫️</span>
+                        <h3>Atmosphere</h3>
+                    </div>
+                    <div class="card-body">
+                        <ul>
+                            <li><strong>78%</strong> Nitrogen</li>
+                            <li><strong>21%</strong> Oxygen</li>
+                            <li><strong>0.04%</strong> Carbon Dioxide</li>
+                        </ul>
+                        <p>Protects life from harmful radiation and maintains stable temperatures.</p>
+                        <a href="#" class="read-more">Read deep dive →</a>
+                    </div>
+                </div>
+                <div class="footprint-card">
+                    <div class="card-header">
+                        <span class="card-icon">🏞️</span>
+                        <h3>Land Cover</h3>
+                    </div>
+                    <div class="card-body">
+                        <ul>
+                            <li><strong>29%</strong> of Earth's surface</li>
+                            <li><strong>33%</strong> Deserts & dry lands</li>
+                            <li><strong>31%</strong> Forests</li>
+                        </ul>
+                        <p>Human activity has modified over 75% of ice-free land surface.</p>
+                        <a href="#" class="read-more">Read deep dive →</a>
+                    </div>
+                </div>
+                <div class="footprint-card">
+                    <div class="card-header">
+                        <span class="card-icon">🌊</span>
+                        <h3>Oceans</h3>
+                    </div>
+                    <div class="card-body">
+                        <ul>
+                            <li><strong>71%</strong> of Earth's surface</li>
+                            <li><strong>97%</strong> of Earth's water</li>
+                            <li><strong>50%+</strong> Oxygen production</li>
+                        </ul>
+                        <p>Oceans regulate climate, produce oxygen, and support vast biodiversity.</p>
+                        <a href="#" class="read-more">Read deep dive →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline -->
+    <section class="timeline-section">
+        <div class="container">
+            <h2 class="section-title">Earth Exploration Milestones</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">1968</div>
+                    <div class="timeline-content">
+                        <h3>Earthrise Photo</h3>
+                        <p>Apollo 8 astronauts captured the iconic "Earthrise" image, showing Earth rising above the Moon's horizon. This photograph fundamentally changed how humanity views our planet.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">1972</div>
+                    <div class="timeline-content">
+                        <h3>The Blue Marble</h3>
+                        <p>Apollo 17 crew photographed the fully illuminated Earth, creating one of the most reproduced images in history and spurring the environmental movement.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">1990</div>
+                    <div class="timeline-content">
+                        <h3>Pale Blue Dot</h3>
+                        <p>Voyager 1 turned its camera back toward Earth from 6 billion km away, capturing our planet as a tiny speck in a sunbeam.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2002</div>
+                    <div class="timeline-content">
+                        <h3>Earth Observing System</h3>
+                        <p>NASA's fleet of Earth-observing satellites began providing comprehensive data on climate, weather, and environmental changes.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2015</div>
+                    <div class="timeline-content">
+                        <h3>DSCOVR Mission</h3>
+                        <p>Launched to monitor space weather and capture daily full-disk images of Earth from L1 point.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer CTAs -->
+    <section class="planet-cta">
+        <div class="container">
+            <h2>Continue Your Journey</h2>
+            <p>Explore more planets and enroll in SpaceEdu courses</p>
+            <div class="cta-buttons">
+                <a href="../enroll.html" class="btn btn-primary">Enroll in SpaceEdu</a>
+                <a href="../blog.html" class="btn btn-secondary">Read the Blog</a>
+                <a href="mars.html" class="btn btn-secondary">Explore Mars →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>SpaceEdu</h4>
+                    <p>Explore the cosmos through interactive learning and data-driven visuals.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../missions.html">Missions</a></li>
+                        <li><a href="../observatory.html">Observatory</a></li>
+                        <li><a href="../blog.html">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Explore Planets</h4>
+                    <ul>
+                        <li><a href="mercury.html">Mercury</a></li>
+                        <li><a href="venus.html">Venus</a></li>
+                        <li><a href="mars.html">Mars</a></li>
+                        <li><a href="jupiter.html">Jupiter</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 SpaceEdu. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/planet.js"></script>
+</body>
+</html>

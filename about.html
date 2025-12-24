@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About SpaceEdu - Learn about our mission to make space education accessible to everyone">
+    <title>About Us | SpaceEdu</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .about-hero {
+            min-height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding-top: 100px;
+        }
+
+        .about-hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, var(--primary-light), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .about-hero p {
+            font-size: 1.3rem;
+            color: var(--text-secondary);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .about-content {
+            padding: 6rem 0;
+        }
+
+        .about-section {
+            margin-bottom: 4rem;
+        }
+
+        .about-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            color: var(--primary-light);
+        }
+
+        .about-section p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--text-secondary);
+            margin-bottom: 1rem;
+        }
+
+        .mission-values {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .value-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 12px;
+            padding: 2rem;
+            transition: all 0.3s;
+        }
+
+        .value-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary);
+            box-shadow: 0 15px 40px rgba(99, 102, 241, 0.3);
+        }
+
+        .value-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--primary-light);
+        }
+
+        .value-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .team-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+            text-align: center;
+        }
+
+        .stat-item {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 12px;
+            padding: 2rem;
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: bold;
+            color: var(--primary-light);
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">SpaceEdu</a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link">Planets <span class="arrow">▼</span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="planets/mercury.html">Mercury</a></li>
+                        <li><a href="planets/venus.html">Venus</a></li>
+                        <li><a href="planets/earth.html">Earth</a></li>
+                        <li><a href="planets/mars.html">Mars</a></li>
+                        <li><a href="planets/jupiter.html">Jupiter</a></li>
+                        <li><a href="planets/saturn.html">Saturn</a></li>
+                        <li><a href="planets/uranus.html">Uranus</a></li>
+                        <li><a href="planets/neptune.html">Neptune</a></li>
+                        <li class="divider"></li>
+                        <li><a href="planets/pluto.html">Pluto</a></li>
+                    </ul>
+                </li>
+                <li><a href="missions.html" class="nav-link">Missions</a></li>
+                <li><a href="observatory.html" class="nav-link">Observatory</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+                <li><a href="enroll.html" class="nav-link btn-enroll">Enroll</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="stars"></div>
+    <div class="stars2"></div>
+    <div class="stars3"></div>
+    <div class="stars4"></div>
+    <div class="stars5"></div>
+    <div class="stars6"></div>
+
+    <section class="about-hero">
+        <div class="container">
+            <h1>About SpaceEdu</h1>
+            <p>Empowering learners worldwide to explore the cosmos through interactive education and data-driven insights</p>
+        </div>
+    </section>
+
+    <section class="about-content">
+        <div class="container">
+            <div class="about-section">
+                <h2>Our Mission</h2>
+                <p>
+                    SpaceEdu was founded with a singular vision: to make space education accessible, engaging, and inspiring 
+                    for everyone. We believe that understanding our place in the universe is fundamental to human knowledge, 
+                    and that the wonders of space exploration should be available to all who seek them.
+                </p>
+                <p>
+                    Through cutting-edge visualizations, interactive learning experiences, and comprehensive resources, we bring 
+                    the cosmos to your fingertips. Whether you're a student, educator, space enthusiast, or simply curious about 
+                    the universe, SpaceEdu provides the tools and knowledge you need to explore beyond our world.
+                </p>
+            </div>
+
+            <div class="team-stats">
+                <div class="stat-item">
+                    <div class="stat-number">100K+</div>
+                    <div class="stat-label">Active Learners</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Educational Resources</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Partner Institutions</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">24/7</div>
+                    <div class="stat-label">Learning Access</div>
+                </div>
+            </div>
+
+            <div class="about-section">
+                <h2>What We Offer</h2>
+                <p>
+                    SpaceEdu combines real-time astronomical data, historical mission archives, and interactive simulations 
+                    to create a comprehensive learning platform. Our planet profiles feature accurate scientific data, 
+                    exploration timelines, and visual representations that bring celestial bodies to life.
+                </p>
+                <p>
+                    From tracking current space missions to observing celestial events through our virtual observatory, 
+                    we provide learners with direct connections to humanity's ongoing journey into space. Our courses are 
+                    designed by experts and updated regularly to reflect the latest discoveries and missions.
+                </p>
+            </div>
+
+            <div class="mission-values">
+                <div class="value-card">
+                    <span class="value-icon">🚀</span>
+                    <h3>Innovation</h3>
+                    <p>We leverage the latest technology to create immersive, interactive learning experiences that make complex concepts accessible and exciting.</p>
+                </div>
+                <div class="value-card">
+                    <span class="value-icon">🌍</span>
+                    <h3>Accessibility</h3>
+                    <p>Quality space education should be available to everyone, regardless of location or background. We're committed to breaking down barriers to learning.</p>
+                </div>
+                <div class="value-card">
+                    <span class="value-icon">📚</span>
+                    <h3>Accuracy</h3>
+                    <p>All our content is based on verified scientific data from NASA, ESA, and leading research institutions, ensuring educational integrity.</p>
+                </div>
+                <div class="value-card">
+                    <span class="value-icon">🌟</span>
+                    <h3>Inspiration</h3>
+                    <p>We aim to spark curiosity and wonder about the universe, inspiring the next generation of scientists, engineers, and explorers.</p>
+                </div>
+                <div class="value-card">
+                    <span class="value-icon">🤝</span>
+                    <h3>Community</h3>
+                    <p>Learning is better together. We foster a global community of space enthusiasts who share knowledge, discoveries, and passion.</p>
+                </div>
+                <div class="value-card">
+                    <span class="value-icon">🔭</span>
+                    <h3>Exploration</h3>
+                    <p>We encourage hands-on learning and critical thinking, empowering learners to ask questions and discover answers about the cosmos.</p>
+                </div>
+            </div>
+
+            <div class="about-section" style="margin-top: 4rem;">
+                <h2>Join Our Journey</h2>
+                <p>
+                    Whether you're taking your first steps into astronomy or deepening your understanding of astrophysics, 
+                    SpaceEdu is here to guide you. Join thousands of learners worldwide who are discovering the wonders of 
+                    space exploration through our platform.
+                </p>
+                <p>
+                    Ready to begin your cosmic journey? Explore our courses, visit our virtual observatory, or dive into 
+                    our comprehensive planet guides. The universe awaits!
+                </p>
+                <div style="margin-top: 2rem; text-align: center;">
+                    <a href="enroll.html" class="btn btn-primary" style="display: inline-block; padding: 1rem 2rem; background: var(--primary); color: white; text-decoration: none; border-radius: 8px; font-weight: 600; transition: all 0.3s;">Start Learning Today</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>SpaceEdu</h4>
+                    <p>Explore the cosmos through interactive learning and data-driven visuals.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="missions.html">Missions</a></li>
+                        <li><a href="observatory.html">Observatory</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Learn More</h4>
+                    <ul>
+                        <li><a href="enroll.html">Enroll</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 SpaceEdu. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
